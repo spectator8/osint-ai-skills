@@ -17,3 +17,13 @@ A modular collection of AI agent skills, guidelines, and prompt frameworks desig
 osint-ai-skills/
 ├── media-post-generation/   # Rules for media/metadata-based OSINT posts
 └── fact-checking/           # Rules for general post verification (planned)
+
+## Versioning
+
+This repository uses Semantic Versioning (`MAJOR.MINOR.PATCH`) for repository milestones and Git tags, and tracks individual skill maturity in the table below.
+
+| Version / Tag | Scope | Notes |
+| --- | --- | --- |
+| `v0.1.0` (current) | Repository bootstrap | Initial `README.md` setup |
+| `v0.2.0` (planned) | `skills/osint-post-generation-rules` | First English OSINT skill release |
+| `v0.3.0` (planned) | `skills/fact-checking` | General post analysis & fact-checking skill |
