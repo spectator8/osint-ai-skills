@@ -31,6 +31,6 @@ This repository uses Semantic Versioning (`MAJOR.MINOR.PATCH`) for repository mi
 | Version / Tag | Scope | Notes |
 | --- | --- | --- |
 | `v0.1.0` | Repository bootstrap | Initial `README.md` setup |
-| `v0.2.0` (planned) | `skills/osint-post-generation-rules` | First English OSINT skill release |
-| `v0.3.0` (planned) | `skills/osint-fact-checking` | General post analysis & fact-checking skill |
+| `v0.2.0` (available, tag pending) | `skills/osint-post-generation-rules` | First English OSINT skill release; skill available, Git tag pending |
+| `v0.3.0` (available, tag pending) | `skills/osint-fact-checking` | General post analysis & fact-checking skill; skill available, Git tag pending |
 | `v0.3.1` (current, tag pending) | `skills/osint-fact-checking/SKILL.md` | Added AI disclaimer section; corresponding Git tag pending creation after PR merge |
