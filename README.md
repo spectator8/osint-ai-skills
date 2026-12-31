@@ -16,7 +16,9 @@ A modular collection of AI agent skills, guidelines, and prompt frameworks desig
 
 ```text
 osint-ai-skills/
+├── CHANGELOG.md
 ├── README.md
+├── VERSION
 └── skills/
     ├── osint-fact-checking/
     │   └── SKILL.md
@@ -26,11 +28,8 @@ osint-ai-skills/
 
 ## Versioning
 
-This repository uses Semantic Versioning (`MAJOR.MINOR.PATCH`) for repository milestones and Git tags, and tracks individual skill maturity in the table below.
+This repository uses Semantic Versioning (`MAJOR.MINOR.PATCH`).
 
-| Version / Tag | Scope | Notes |
-| --- | --- | --- |
-| `v0.1.0` | Repository bootstrap | Initial `README.md` setup |
-| `v0.2.0` (available) | `skills/osint-post-generation-rules` | First English OSINT skill release; Git tag `v0.2.0` exists |
-| `v0.3.0` (available) | `skills/osint-fact-checking` | General post analysis & fact-checking skill; Git tag `v0.3.0` exists |
-| `v0.3.1` (current, tag pending) | `skills/osint-fact-checking/SKILL.md` | Added AI disclaimer section; corresponding Git tag pending creation after PR merge |
+- The current version is stored in [`VERSION`](VERSION).
+- Historical changes and version entries are recorded in [`CHANGELOG.md`](CHANGELOG.md).
+- Git tags are not used for version tracking.
